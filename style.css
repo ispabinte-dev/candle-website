@@ -1,0 +1,309 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffaf4;
+}
+
+/* Top Bar */
+.top-bar {
+    background: #704b3c;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+}
+
+/* Main Header */
+.main-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 5%;
+    background: #ffffff;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #704b3c;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+/* Search Box */
+.search-box {
+    display: flex;
+    border: 1px solid #d8c7b7;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.search-box input {
+    padding: 12px;
+    width: 230px;
+    border: none;
+    outline: none;
+}
+
+.search-box button {
+    padding: 10px 15px;
+    border: none;
+    background: #704b3c;
+    color: white;
+    cursor: pointer;
+}
+
+/* Header Icons */
+.header-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.header-icons a {
+    text-decoration: none;
+    color: #50372c;
+    font-size: 14px;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 5%;
+    background: #fffaf4;
+    border-top: 1px solid #eee1d5;
+}
+
+.category-btn {
+    background: #704b3c;
+    color: white;
+    border: none;
+    padding: 13px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #50372c;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #b47b54;
+}
+
+.contact {
+    color: #704b3c;
+    font-size: 14px;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 430px;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(55, 34, 25, 0.80),
+            rgba(55, 34, 25, 0.10)
+        ),
+        url("images/candle-banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 50px 10%;
+}
+
+.hero-content {
+    color: white;
+}
+
+.hero-content p {
+    font-size: 15px;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-family: Georgia, serif;
+    margin-bottom: 15px;
+}
+
+.hero-content h4 {
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.shop-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    border: 1px solid white;
+    padding: 12px 30px;
+    transition: 0.3s;
+}
+
+.shop-btn:hover {
+    background: white;
+    color: #704b3c;
+}
+
+
+/*sidebar*/
+
+
+/* Browse Categories */
+.category-btn {
+    background-color: #704b3c;
+    color: white;
+    border: none;
+    padding: 15px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+
+
+/*sidebar*/
+
+.sidebar {
+    width: 300px;
+    height: 100vh;
+    background-color: #fffaf5;
+    position: fixed;
+    top: 0;
+    left: -300px;
+    z-index: 1000;
+    transition: 0.4s;
+}
+
+.sidebar.open {
+    left: 0;
+}
+
+.sidebarHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #704e3e;
+    color: white;
+}
+
+.closeBtn {
+    font-size: 28px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 20px;
+}
+
+.sidebar ul li {
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.sidebar ul li a {
+    text-decoration: none;
+    color: #704e3e;
+    font-size: 16px;
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    display: none;
+    z-index: 999;
+}
+
+.overlay.show {
+    display: block;
+}
+
+/*popup*/
+
+.welcome-popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.popup-content {
+    background: #fffaf5;
+    padding: 35px;
+    width: 400px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.popup-content h2 {
+    color: #704e3e;
+}
+
+.popup-content p {
+    color: #555;
+    margin: 20px 0;
+}
+
+.popup-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.popup-buttons button {
+    padding: 12px 35px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.yes-btn {
+    background: #704e3e;
+    color: white;
+}
+
+.no-btn {
+    background: #e8ddd3;
+    color: #704e3e;
+}
